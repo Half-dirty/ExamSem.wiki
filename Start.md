@@ -5,6 +5,7 @@
 [Кузнецов Никита Владимирович](https://github.com/Half-dirty)  
 [Пащенко Анастасия Александровна](https://github.com/sorrrrow)
 ## Документация
+[Техническое задание по ExamSem ТиМП](https://github.com/Half-dirty/ExamSem/blob/92171a47d4367bd70a5fc398703a5487dfe0bae4/1.%20%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%20ExamSem%20%D0%A2%D0%B8%D0%9C%D0%9F.docx)
 ### Диаграмма классов сервер
 ![image_2025-04-04_18-06-36 (2)](https://github.com/user-attachments/assets/6eeff3d3-7b19-4e0c-95c7-7d3882f1b597)
 ### Диаграмма классов клиент
