@@ -11,6 +11,7 @@
 ### Диаграмма классов сервер
 ![image_2025-04-04_18-06-36 (2)](https://github.com/user-attachments/assets/6eeff3d3-7b19-4e0c-95c7-7d3882f1b597)
 ### Диаграмма классов клиент
+![uml_client](https://github.com/Half-dirty/ExamSem/blob/documents/uml_client.png?raw=true)
 ### Диаграмма претендентов использования
 ![image_2025-04-04_18-06-36](https://github.com/user-attachments/assets/8ae15927-1e90-4027-a4ea-c9bbcee9a6f1)
 ## Ход работы
